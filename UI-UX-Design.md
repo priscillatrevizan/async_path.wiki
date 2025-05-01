@@ -9,6 +9,8 @@
  - Solicitando auxilio financeiro courseira [(saiba mais aqui)](https://www.coursera.support/s/article/209819033-Apply-for-Financial-Aid-or-a-Scholarship?language=en_US)
  - Bolsas de Estudos Google pelo CIEE [(saiba mais aqui)](https://portal.ciee.org.br/quero-me-preparar/google-tech/)
 
+---
+
 ### ✨[Bootcampinho](https://sheisacreative.com.br/curso/bootcampinho-ui-ux-design-2)
 <img src="https://github.com/user-attachments/assets/2eaed6f3-81e1-4558-96ed-6f8ef952af86" width="200" height="auto" />
 
