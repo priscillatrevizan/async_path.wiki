@@ -1,4 +1,4 @@
-## async_path
+## Menu
 
 ### [Why?](https://github.com/priscillatrevizan/async_path/wiki/Why%3F)
 
