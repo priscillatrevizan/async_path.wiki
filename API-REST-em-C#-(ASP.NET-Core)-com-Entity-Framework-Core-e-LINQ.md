@@ -6,7 +6,11 @@ em C# utilizando **ASP.NET Core**, **Entity Framework Core** e **LINQ**,
 com separação clara de responsabilidades e uso de DTOs para controle da
 exposição de dados.
 
+<br>
 
+▶️ [Um vídeo sobre isso](https://drive.google.com/file/d/1P2cTjedqEpUVRtAxaNo7gx380gO9mRZn/view?usp=sharing)
+
+<br>
 
 ## Características da API REST
 
@@ -19,7 +23,7 @@ Uma API REST em ASP.NET Core é caracterizada por:
 
 ➡️ Esses elementos caracterizam uma **API REST**.
 
-
+<br>
 
 ## Uso do Entity Framework Core
 
@@ -29,6 +33,7 @@ Uma API REST em ASP.NET Core é caracterizada por:
 
 ➡️ O EF Core atua como ORM.
 
+<br>
 
 ## Uso de LINQ
 
@@ -39,6 +44,7 @@ LINQ é utilizado para:
 -   Inclusão de relacionamentos (`Include`)
 -   Transformação de dados para DTOs
 
+<br>
 
 ## Fluxo da Requisição
 
@@ -56,10 +62,12 @@ LINQ é utilizado para:
     Banco
 ```
 
+<br>
 
 # Fluxo da Requisição e Arquitetura da API
 ## Camadas da Aplicação
 
+<br>
 
 ### 1️⃣ Cliente
 
@@ -71,8 +79,7 @@ Realiza requisições HTTP e conhece apenas o contrato da API (DTO), é ofront-e
 
 > 📌 O cliente fala com a **API**, não com o sistema interno.
 
-
-
+<br>
 
 ### 2️⃣ Controller
 
@@ -86,8 +93,7 @@ O Controller define rotas, recebe requisições e encaminha para o Service. Não
 
 > 📌 O Controller é uma **porta de entrada**, não um cérebro.
 
-
-
+<br>
 
 ### 3️⃣ Service
 
@@ -101,8 +107,7 @@ Orquestra casos de uso, aplica regras e transforma dados em DTO. O Service conce
 
 > 📌 O Service é o **coração da aplicação**.
 
-
-
+<br>
 
 ### 4️⃣ Repository
 
@@ -117,8 +122,7 @@ O Repository encapsula o acesso ao EF Core e define consultas ao banco, abstrai 
 
 > 📌 O Repository fala com o banco **para o sistema**, não para o cliente.
 
-
-
+<br>
 
 ### 5️⃣ Models
 
@@ -131,8 +135,7 @@ Os Models representam o schema do banco e não são expostos ao cliente:
 
 > 📌 Models existem para **persistência**, não para contrato de API.
 
-
-
+<br>
 
 ### 6️⃣ Banco de Dados
 
@@ -145,8 +148,7 @@ Armazena os dados e não dita regras de negócio. O banco de dados:
 
 > 📌 O banco é um **detalhe de infraestrutura**.
 
-
-
+<br>
 
 ### 🧩 Domain.Entities
 
@@ -169,8 +171,7 @@ acoplamento direto com o banco.
 
 Mesmo que inicialmente simples, o domínio **protege a arquitetura**.
 
-
-
+<br>
 
 ## 🔍 Princípios Arquiteturais Aplicados
 
@@ -182,7 +183,8 @@ Mesmo que inicialmente simples, o domínio **protege a arquitetura**.
 
 📌 Tudo isso sem **overengineering**.
 
-
+<br>
+<br>
 
 ## Conclusão
 
